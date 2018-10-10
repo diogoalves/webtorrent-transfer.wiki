@@ -1,8 +1,9 @@
 BitTorrent for video distribuition
 
-* Privacy:  if Netflix used P2P, you’d be able to track which IPs had parts of which movies and start profiling Netflix customers. That would be bad.
+* Privacy:  if Netflix used P2P, you’d be able to track which IPs had parts of which movies and start profiling Netflix customers. That would be bad. Fix: There is a simple way to fix that. You wouldn't want to force everyone to upload anyway (some are on metered connections etc.), so what you would do is offer a nominal discount for uploading, but if you choose it then you don't just host what you watch, you host whatever needs more hosting capacity. Then random third parties can't tell what you watch because what you host is random. This reduces the efficiency somewhat, but it's easy to minimize that: Don't give someone a hundred movies to host, give them one movie and have them host it a hundred times (over the course of a year).
 
-* Slow to bootstrap: we could fix it with bittorrent capable cdn. 
+* Slow to bootstrap: we could fix it with bittorrent capable cdn. Like https://docs.aws.amazon.com/AmazonS3/latest/dev/S3Torrent.html
+
 
 * What are bittorrent error tolerance details when not using TCP, is it possible to disable extra crc checks? Popcorn time?
 
@@ -23,4 +24,12 @@ Can I create a lighter bittorrent without all erro checking
 Waht about bittorrent next gen?
 
 
-May be a hybrid client that naturally 
+* May be a hybrid client that naturally seeks for a traditional conventional CDN and eventually looks for not realtime data in a torrent/webtorrent network?
+"My solution to this for a video streaming service is to have a master network that you control that feeds the data needed to cover the next 30 seconds of video playback, with future segments coming in via torrents. If any segment is still downloading once it hits the 30 second threshold the connection is dropped and that segment is downloaded from your more than capable network."
+
+
+
+
+
+* Is there creating a RMTP like protocol over webrtc instead using webtorrent?
+
